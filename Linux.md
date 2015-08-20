@@ -93,5 +93,11 @@ update-rc.d, sysv-rc-conf, chkconfig, так же смотри upstart
 
 mueller - need learnig
 
+http://habrahabr.ru/post/137215/
+
+http://habrahabr.ru/sandbox/40523/
+
+xbindkeys
+
 
 
