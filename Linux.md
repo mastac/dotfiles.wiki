@@ -85,3 +85,9 @@ mysql-console:
 mysql> use database;
 mysql> source database.sql
 
+## Управление службами
+
+update-rc.d
+sysv-rc-conf
+chkconfig
+
