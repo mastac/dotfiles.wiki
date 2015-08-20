@@ -89,5 +89,9 @@ mysql> source database.sql
 
 update-rc.d, sysv-rc-conf, chkconfig, так же смотри upstart
 
+## Консольный переводчик
+
+mueller - need learnig
+
 
 
