@@ -87,7 +87,7 @@ mysql> source database.sql
 
 ## Управление службами
 
-update-rc.d
-sysv-rc-conf
-chkconfig
+update-rc.d, sysv-rc-conf, chkconfig, так же смотри upstart
+
+
 
