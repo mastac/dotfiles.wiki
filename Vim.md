@@ -1,5 +1,7 @@
-Вот здесь описано много о ВИМ 
-http://proft.me/2013/01/20/poleznye-sovety-dlya-vim-4/ 
+TEst
+
+Вот здесь описано много о ВИМ
+http://proft.me/2013/01/20/poleznye-sovety-dlya-vim-4/
 нужно изучить...
 
 Учебник
